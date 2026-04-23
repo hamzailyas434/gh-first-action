@@ -5,6 +5,9 @@ jobs:
     runs-on: macos-latest
     steps:
       - name: Print Greeting
-        run: echo "Hello world"
+        run: |
+          echo "Hello world"
+          echo "Hello world 2"
+          echo "Hello world 3"
       - name: Print GoodBye
         run: echo "Done Bye!"
